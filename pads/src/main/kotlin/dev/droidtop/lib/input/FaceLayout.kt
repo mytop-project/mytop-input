@@ -1,7 +1,7 @@
 package dev.droidtop.lib.input
 
 // droidtop's runtime-common FaceLayout.kt, moved here unchanged but for the family's type: PadFamily is what
-// droidtop called GlyphFamily (Droidtop/tracker#867 D4: one shared controller model). Its SPEC references are
+// droidtop called GlyphFamily (mytop-project/tracker#867 D4: one shared controller model). Its SPEC references are
 // droidtop's docs/SPEC.md.
 
 enum class FacePosition { BOTTOM, RIGHT, LEFT, TOP }

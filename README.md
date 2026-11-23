@@ -1,6 +1,6 @@
-# lib-input
+# mytop-input
 
-Controllers for droidtop, Enginehost and Pythia: one of the shared library families of Droidtop/tracker#867.
+Controllers for droidtop, Enginehost and Pythia: one of the shared library families of mytop-project/tracker#867.
 The libraries belong to no program; each program has its own scaffold and pins a tagged release of each
 library it uses (#867 D2). The owner's decision for this one (D4): "one shared controller model, with each
 app's own vocabulary on top".
@@ -26,12 +26,12 @@ scripts/check-api-compat.sh  # no API removed since the last release without a b
 ```
 
 CI (`.github/workflows/ci.yml`) runs both. Each program that uses this library gets a job there that builds and
-tests it against the commit (#867 D2); the commit that moves a program onto lib-input adds it. Work lands on
+tests it against the commit (#867 D2); the commit that moves a program onto mytop-input adds it. Work lands on
 `main` from `ci/*` branches once CI is green.
 
 ## Versions
 
-**The public API stays compatible within a version** (Droidtop/tracker#867, owner 2026-11-04: "I should be able to
+**The public API stays compatible within a version** (mytop-project/tracker#867, owner 2026-11-04: "I should be able to
 bump the version number and immediately get the benefit"). A program takes a fix by moving its pin, with no change to
 its own code. Each module's public API is checked in as `<module>/api/<module>.api` (the Kotlin binary-compatibility
 validator): `./gradlew apiCheck` fails when the API is not its dump, and `./gradlew apiDump` rewrites it.

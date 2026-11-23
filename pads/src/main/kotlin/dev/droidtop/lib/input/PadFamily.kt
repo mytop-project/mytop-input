@@ -2,7 +2,7 @@ package dev.droidtop.lib.input
 
 /**
  * What is printed on a pad's face buttons, the one model droidtop and Enginehost draw glyphs by
- * (Droidtop/tracker#867 D4: "one shared controller model, with each app's own vocabulary on top").
+ * (mytop-project/tracker#867 D4: "one shared controller model, with each app's own vocabulary on top").
  * [id] is the word a program stores; [fromId] reads it, and an enum name in any case too.
  */
 enum class PadFamily(val id: String) {

@@ -10,7 +10,7 @@ draw a pad's glyphs by it, through this library's `PadFamilies`.
 - Licence: zlib, Copyright (C) Valve Corporation. The text is in `LICENSE` beside this file.
 - Generated from SDL commit `4c2d9014afda49553c76f7045529207bb593f9b5`. droidtop and Enginehost each
   generated their own copy from that commit with their own copy of this script until both moved here
-  (Droidtop/tracker#867).
+  (mytop-project/tracker#867).
 
 ## What is shipped
 

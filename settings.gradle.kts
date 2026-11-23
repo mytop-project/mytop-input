@@ -1,4 +1,4 @@
-rootProject.name = "lib-input"
+rootProject.name = "mytop-input"
 
 pluginManagement {
     repositories {
