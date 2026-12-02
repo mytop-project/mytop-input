@@ -1,0 +1,468 @@
+public abstract class dev/droidtop/mapping/Binding {
+	public static final field Companion Ldev/droidtop/mapping/Binding$Companion;
+	public final fun getLabel ()Ljava/lang/String;
+	public abstract fun getRaw ()Ljava/lang/String;
+}
+
+public final class dev/droidtop/mapping/Binding$Companion {
+	public final fun parse (Ljava/lang/String;)Ldev/droidtop/mapping/Binding;
+}
+
+public final class dev/droidtop/mapping/Binding$ControllerAction : dev/droidtop/mapping/Binding {
+	public fun <init> (Ljava/util/List;Ljava/lang/String;)V
+	public final fun component1 ()Ljava/util/List;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun copy (Ljava/util/List;Ljava/lang/String;)Ldev/droidtop/mapping/Binding$ControllerAction;
+	public static synthetic fun copy$default (Ldev/droidtop/mapping/Binding$ControllerAction;Ljava/util/List;Ljava/lang/String;ILjava/lang/Object;)Ldev/droidtop/mapping/Binding$ControllerAction;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getRaw ()Ljava/lang/String;
+	public final fun getWords ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/droidtop/mapping/Binding$GameAction : dev/droidtop/mapping/Binding {
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ldev/droidtop/mapping/Binding$GameAction;
+	public static synthetic fun copy$default (Ldev/droidtop/mapping/Binding$GameAction;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ldev/droidtop/mapping/Binding$GameAction;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAction ()Ljava/lang/String;
+	public fun getRaw ()Ljava/lang/String;
+	public final fun getSet ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/droidtop/mapping/Binding$KeyPress : dev/droidtop/mapping/Binding {
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;)Ldev/droidtop/mapping/Binding$KeyPress;
+	public static synthetic fun copy$default (Ldev/droidtop/mapping/Binding$KeyPress;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ldev/droidtop/mapping/Binding$KeyPress;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getKey ()Ljava/lang/String;
+	public fun getRaw ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/droidtop/mapping/Binding$ModeShift : dev/droidtop/mapping/Binding {
+	public fun <init> (Ljava/lang/String;ILjava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()I
+	public final fun component3 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;ILjava/lang/String;)Ldev/droidtop/mapping/Binding$ModeShift;
+	public static synthetic fun copy$default (Ldev/droidtop/mapping/Binding$ModeShift;Ljava/lang/String;ILjava/lang/String;ILjava/lang/Object;)Ldev/droidtop/mapping/Binding$ModeShift;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getGroupId ()I
+	public fun getRaw ()Ljava/lang/String;
+	public final fun getSource ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/droidtop/mapping/Binding$MouseButton : dev/droidtop/mapping/Binding {
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;)Ldev/droidtop/mapping/Binding$MouseButton;
+	public static synthetic fun copy$default (Ldev/droidtop/mapping/Binding$MouseButton;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ldev/droidtop/mapping/Binding$MouseButton;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getButton ()Ljava/lang/String;
+	public fun getRaw ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/droidtop/mapping/Binding$MouseWheel : dev/droidtop/mapping/Binding {
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;)Ldev/droidtop/mapping/Binding$MouseWheel;
+	public static synthetic fun copy$default (Ldev/droidtop/mapping/Binding$MouseWheel;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ldev/droidtop/mapping/Binding$MouseWheel;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDirection ()Ljava/lang/String;
+	public fun getRaw ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/droidtop/mapping/Binding$Other : dev/droidtop/mapping/Binding {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Ldev/droidtop/mapping/Binding$Other;
+	public static synthetic fun copy$default (Ldev/droidtop/mapping/Binding$Other;Ljava/lang/String;ILjava/lang/Object;)Ldev/droidtop/mapping/Binding$Other;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getRaw ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/droidtop/mapping/Binding$XinputButton : dev/droidtop/mapping/Binding {
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;)Ldev/droidtop/mapping/Binding$XinputButton;
+	public static synthetic fun copy$default (Ldev/droidtop/mapping/Binding$XinputButton;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ldev/droidtop/mapping/Binding$XinputButton;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getButton ()Ljava/lang/String;
+	public fun getRaw ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/droidtop/mapping/ControllerLayout {
+	public static final field Companion Ldev/droidtop/mapping/ControllerLayout$Companion;
+	public static final field ROOT Ljava/lang/String;
+	public fun <init> (Ldev/droidtop/mapping/KvNode;)V
+	public final fun getActionSets ()Ljava/util/List;
+	public final fun getControllerType ()Ljava/lang/String;
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getGroups ()Ljava/util/List;
+	public final fun getPresets ()Ljava/util/List;
+	public final fun getRoot ()Ldev/droidtop/mapping/KvNode;
+	public final fun getSettings ()Ljava/util/Map;
+	public final fun getTitle ()Ljava/lang/String;
+	public final fun getVersion ()Ljava/lang/String;
+	public final fun group (I)Ldev/droidtop/mapping/ControllerLayout$Group;
+	public final fun localized (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+	public static synthetic fun localized$default (Ldev/droidtop/mapping/ControllerLayout;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ljava/lang/String;
+	public final fun write ()Ljava/lang/String;
+}
+
+public final class dev/droidtop/mapping/ControllerLayout$ActionSet {
+	public fun <init> (Ldev/droidtop/mapping/KvNode;Z)V
+	public final fun getLayer ()Z
+	public final fun getName ()Ljava/lang/String;
+	public final fun getNode ()Ldev/droidtop/mapping/KvNode;
+	public final fun getParent ()Ljava/lang/String;
+	public final fun getTitle ()Ljava/lang/String;
+}
+
+public final class dev/droidtop/mapping/ControllerLayout$Activator {
+	public fun <init> (Ldev/droidtop/mapping/KvNode;)V
+	public final fun getBindings ()Ljava/util/List;
+	public final fun getNode ()Ldev/droidtop/mapping/KvNode;
+	public final fun getSettings ()Ljava/util/Map;
+	public final fun getType ()Ljava/lang/String;
+}
+
+public final class dev/droidtop/mapping/ControllerLayout$Companion {
+	public final fun parse (Ljava/lang/String;)Ldev/droidtop/mapping/ControllerLayout;
+}
+
+public final class dev/droidtop/mapping/ControllerLayout$Group {
+	public fun <init> (Ldev/droidtop/mapping/KvNode;)V
+	public final fun getId ()Ljava/lang/Integer;
+	public final fun getInputs ()Ljava/util/List;
+	public final fun getMode ()Ljava/lang/String;
+	public final fun getNode ()Ldev/droidtop/mapping/KvNode;
+	public final fun getSettings ()Ljava/util/Map;
+	public final fun input (Ljava/lang/String;)Ldev/droidtop/mapping/ControllerLayout$Input;
+}
+
+public final class dev/droidtop/mapping/ControllerLayout$Input {
+	public fun <init> (Ldev/droidtop/mapping/KvNode;)V
+	public final fun getActivators ()Ljava/util/List;
+	public final fun getName ()Ljava/lang/String;
+	public final fun getNode ()Ldev/droidtop/mapping/KvNode;
+}
+
+public final class dev/droidtop/mapping/ControllerLayout$Preset {
+	public fun <init> (Ldev/droidtop/mapping/KvNode;)V
+	public final fun getId ()Ljava/lang/Integer;
+	public final fun getName ()Ljava/lang/String;
+	public final fun getNode ()Ldev/droidtop/mapping/KvNode;
+	public final fun getSources ()Ljava/util/List;
+}
+
+public final class dev/droidtop/mapping/ControllerLayout$SourceBinding {
+	public static final field Companion Ldev/droidtop/mapping/ControllerLayout$SourceBinding$Companion;
+	public fun <init> (ILjava/lang/String;ZZ)V
+	public final fun component1 ()I
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Z
+	public final fun component4 ()Z
+	public final fun copy (ILjava/lang/String;ZZ)Ldev/droidtop/mapping/ControllerLayout$SourceBinding;
+	public static synthetic fun copy$default (Ldev/droidtop/mapping/ControllerLayout$SourceBinding;ILjava/lang/String;ZZILjava/lang/Object;)Ldev/droidtop/mapping/ControllerLayout$SourceBinding;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getActive ()Z
+	public final fun getGroupId ()I
+	public final fun getModeShift ()Z
+	public final fun getSource ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/droidtop/mapping/ControllerLayout$SourceBinding$Companion {
+	public final fun parse (Ljava/lang/String;Ljava/lang/String;)Ldev/droidtop/mapping/ControllerLayout$SourceBinding;
+}
+
+public final class dev/droidtop/mapping/HoldCombo {
+	public static final field Companion Ldev/droidtop/mapping/HoldCombo$Companion;
+	public fun <init> (IIJ)V
+	public final fun due (J)Z
+	public final fun getHoldMs ()J
+	public final fun press (IJ)V
+	public final fun release (I)V
+}
+
+public final class dev/droidtop/mapping/HoldCombo$Companion {
+	public final fun stickClicks ()Ldev/droidtop/mapping/HoldCombo;
+}
+
+public final class dev/droidtop/mapping/KeyValues {
+	public static final field INSTANCE Ldev/droidtop/mapping/KeyValues;
+	public final fun parse (Ljava/lang/String;)Ljava/util/List;
+	public final fun write (Ljava/util/List;)Ljava/lang/String;
+}
+
+public final class dev/droidtop/mapping/KeyValuesException : java/lang/IllegalArgumentException {
+	public fun <init> (ILjava/lang/String;)V
+	public final fun getLine ()I
+}
+
+public final class dev/droidtop/mapping/KvNode {
+	public static final field Companion Ldev/droidtop/mapping/KvNode$Companion;
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun all (Ljava/lang/String;)Ljava/util/List;
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/util/List;
+	public final fun component4 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;)Ldev/droidtop/mapping/KvNode;
+	public static synthetic fun copy$default (Ldev/droidtop/mapping/KvNode;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;ILjava/lang/Object;)Ldev/droidtop/mapping/KvNode;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun first (Ljava/lang/String;)Ldev/droidtop/mapping/KvNode;
+	public final fun getChildren ()Ljava/util/List;
+	public final fun getCondition ()Ljava/lang/String;
+	public final fun getKey ()Ljava/lang/String;
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public final fun isBlock ()Z
+	public final fun string (Ljava/lang/String;)Ljava/lang/String;
+	public final fun strings ()Ljava/util/Map;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/droidtop/mapping/KvNode$Companion {
+	public final fun block (Ljava/lang/String;[Ldev/droidtop/mapping/KvNode;)Ldev/droidtop/mapping/KvNode;
+	public final fun leaf (Ljava/lang/String;Ljava/lang/String;)Ldev/droidtop/mapping/KvNode;
+}
+
+public final class dev/droidtop/mapping/MappingEngine {
+	public static final field Companion Ldev/droidtop/mapping/MappingEngine$Companion;
+	public static final field DEFAULT_DOUBLE_TAP_MS J
+	public static final field DEFAULT_LONG_PRESS_MS J
+	public static final field MOUSE_DEADZONE F
+	public static final field MOUSE_FULL_WIDTHS_PER_S F
+	public static final field SCROLL_DOWN Ljava/lang/String;
+	public static final field SCROLL_STEPS_PER_S F
+	public static final field SCROLL_UP Ljava/lang/String;
+	public static final field STICK_DPAD_THRESHOLD F
+	public fun <init> (Ldev/droidtop/mapping/ControllerLayout;Ljava/lang/Integer;)V
+	public synthetic fun <init> (Ldev/droidtop/mapping/ControllerLayout;Ljava/lang/Integer;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun getPresetId ()I
+	public final fun groupOn (Ljava/lang/String;)Ldev/droidtop/mapping/ControllerLayout$Group;
+	public final fun press (Ljava/lang/String;Ljava/lang/String;J)Ljava/util/List;
+	public final fun release (Ljava/lang/String;Ljava/lang/String;J)Ljava/util/List;
+	public final fun stick (Ljava/lang/String;FFJ)Ljava/util/List;
+	public final fun tick (J)Ljava/util/List;
+}
+
+public final class dev/droidtop/mapping/MappingEngine$Companion {
+	public final fun directions (FF)Ljava/util/Set;
+	public final fun mouseVelocity (FF)Lkotlin/Pair;
+	public final fun scrollRate (F)F
+}
+
+public abstract class dev/droidtop/mapping/MappingEngine$Output {
+}
+
+public final class dev/droidtop/mapping/MappingEngine$Output$ActionDown : dev/droidtop/mapping/MappingEngine$Output {
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;)Ldev/droidtop/mapping/MappingEngine$Output$ActionDown;
+	public static synthetic fun copy$default (Ldev/droidtop/mapping/MappingEngine$Output$ActionDown;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ldev/droidtop/mapping/MappingEngine$Output$ActionDown;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAction ()Ljava/lang/String;
+	public final fun getSet ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/droidtop/mapping/MappingEngine$Output$ActionUp : dev/droidtop/mapping/MappingEngine$Output {
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;)Ldev/droidtop/mapping/MappingEngine$Output$ActionUp;
+	public static synthetic fun copy$default (Ldev/droidtop/mapping/MappingEngine$Output$ActionUp;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ldev/droidtop/mapping/MappingEngine$Output$ActionUp;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAction ()Ljava/lang/String;
+	public final fun getSet ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/droidtop/mapping/MappingEngine$Output$KeyDown : dev/droidtop/mapping/MappingEngine$Output {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Ldev/droidtop/mapping/MappingEngine$Output$KeyDown;
+	public static synthetic fun copy$default (Ldev/droidtop/mapping/MappingEngine$Output$KeyDown;Ljava/lang/String;ILjava/lang/Object;)Ldev/droidtop/mapping/MappingEngine$Output$KeyDown;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getKey ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/droidtop/mapping/MappingEngine$Output$KeyUp : dev/droidtop/mapping/MappingEngine$Output {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Ldev/droidtop/mapping/MappingEngine$Output$KeyUp;
+	public static synthetic fun copy$default (Ldev/droidtop/mapping/MappingEngine$Output$KeyUp;Ljava/lang/String;ILjava/lang/Object;)Ldev/droidtop/mapping/MappingEngine$Output$KeyUp;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getKey ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/droidtop/mapping/MappingEngine$Output$MouseDown : dev/droidtop/mapping/MappingEngine$Output {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Ldev/droidtop/mapping/MappingEngine$Output$MouseDown;
+	public static synthetic fun copy$default (Ldev/droidtop/mapping/MappingEngine$Output$MouseDown;Ljava/lang/String;ILjava/lang/Object;)Ldev/droidtop/mapping/MappingEngine$Output$MouseDown;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getButton ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/droidtop/mapping/MappingEngine$Output$MouseMove : dev/droidtop/mapping/MappingEngine$Output {
+	public fun <init> (FF)V
+	public final fun component1 ()F
+	public final fun component2 ()F
+	public final fun copy (FF)Ldev/droidtop/mapping/MappingEngine$Output$MouseMove;
+	public static synthetic fun copy$default (Ldev/droidtop/mapping/MappingEngine$Output$MouseMove;FFILjava/lang/Object;)Ldev/droidtop/mapping/MappingEngine$Output$MouseMove;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDx ()F
+	public final fun getDy ()F
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/droidtop/mapping/MappingEngine$Output$MouseUp : dev/droidtop/mapping/MappingEngine$Output {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Ldev/droidtop/mapping/MappingEngine$Output$MouseUp;
+	public static synthetic fun copy$default (Ldev/droidtop/mapping/MappingEngine$Output$MouseUp;Ljava/lang/String;ILjava/lang/Object;)Ldev/droidtop/mapping/MappingEngine$Output$MouseUp;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getButton ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/droidtop/mapping/MappingEngine$Output$PadDown : dev/droidtop/mapping/MappingEngine$Output {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Ldev/droidtop/mapping/MappingEngine$Output$PadDown;
+	public static synthetic fun copy$default (Ldev/droidtop/mapping/MappingEngine$Output$PadDown;Ljava/lang/String;ILjava/lang/Object;)Ldev/droidtop/mapping/MappingEngine$Output$PadDown;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getButton ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/droidtop/mapping/MappingEngine$Output$PadUp : dev/droidtop/mapping/MappingEngine$Output {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Ldev/droidtop/mapping/MappingEngine$Output$PadUp;
+	public static synthetic fun copy$default (Ldev/droidtop/mapping/MappingEngine$Output$PadUp;Ljava/lang/String;ILjava/lang/Object;)Ldev/droidtop/mapping/MappingEngine$Output$PadUp;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getButton ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/droidtop/mapping/MappingEngine$Output$PresetChanged : dev/droidtop/mapping/MappingEngine$Output {
+	public fun <init> (I)V
+	public final fun component1 ()I
+	public final fun copy (I)Ldev/droidtop/mapping/MappingEngine$Output$PresetChanged;
+	public static synthetic fun copy$default (Ldev/droidtop/mapping/MappingEngine$Output$PresetChanged;IILjava/lang/Object;)Ldev/droidtop/mapping/MappingEngine$Output$PresetChanged;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getPresetId ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/droidtop/mapping/MappingEngine$Output$StickMove : dev/droidtop/mapping/MappingEngine$Output {
+	public fun <init> (Ljava/lang/String;FF)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()F
+	public final fun component3 ()F
+	public final fun copy (Ljava/lang/String;FF)Ldev/droidtop/mapping/MappingEngine$Output$StickMove;
+	public static synthetic fun copy$default (Ldev/droidtop/mapping/MappingEngine$Output$StickMove;Ljava/lang/String;FFILjava/lang/Object;)Ldev/droidtop/mapping/MappingEngine$Output$StickMove;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getStick ()Ljava/lang/String;
+	public final fun getX ()F
+	public final fun getY ()F
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/droidtop/mapping/MappingEngine$Output$Wheel : dev/droidtop/mapping/MappingEngine$Output {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Ldev/droidtop/mapping/MappingEngine$Output$Wheel;
+	public static synthetic fun copy$default (Ldev/droidtop/mapping/MappingEngine$Output$Wheel;Ljava/lang/String;ILjava/lang/Object;)Ldev/droidtop/mapping/MappingEngine$Output$Wheel;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDirection ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/droidtop/mapping/MappingEngine$Physical {
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;)Ldev/droidtop/mapping/MappingEngine$Physical;
+	public static synthetic fun copy$default (Ldev/droidtop/mapping/MappingEngine$Physical;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ldev/droidtop/mapping/MappingEngine$Physical;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getInput ()Ljava/lang/String;
+	public final fun getSource ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/droidtop/mapping/PadInputs {
+	public static final field INSTANCE Ldev/droidtop/mapping/PadInputs;
+	public static final field KEYCODE_BUTTON_A I
+	public static final field KEYCODE_BUTTON_B I
+	public static final field KEYCODE_BUTTON_L1 I
+	public static final field KEYCODE_BUTTON_L2 I
+	public static final field KEYCODE_BUTTON_R1 I
+	public static final field KEYCODE_BUTTON_R2 I
+	public static final field KEYCODE_BUTTON_SELECT I
+	public static final field KEYCODE_BUTTON_START I
+	public static final field KEYCODE_BUTTON_THUMBL I
+	public static final field KEYCODE_BUTTON_THUMBR I
+	public static final field KEYCODE_BUTTON_X I
+	public static final field KEYCODE_BUTTON_Y I
+	public static final field KEYCODE_DPAD_DOWN I
+	public static final field KEYCODE_DPAD_LEFT I
+	public static final field KEYCODE_DPAD_RIGHT I
+	public static final field KEYCODE_DPAD_UP I
+	public static final field LEFT_STICK Ljava/lang/String;
+	public static final field RIGHT_STICK Ljava/lang/String;
+	public final fun physical (I)Ldev/droidtop/mapping/MappingEngine$Physical;
+}
+
+public final class dev/droidtop/mapping/SteamKeys {
+	public static final field INSTANCE Ldev/droidtop/mapping/SteamKeys;
+	public final fun androidKeyCode (Ljava/lang/String;)Ljava/lang/Integer;
+}
+
