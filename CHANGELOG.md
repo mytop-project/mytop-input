@@ -3,6 +3,14 @@
 All notable changes to mytop-input. Versions follow [Semantic Versioning](https://semver.org/)
 (in 0.x, only a new minor version may break the API; CI enforces it).
 
+## [0.1.3]
+
+### Added
+- `:mapping`: the controls engine (`MappingEngine`, `ControllerLayout`, `PadInputs`, `SteamKeys`, `KeyValues`,
+  `HoldCombo`), moved unchanged from droidtop's `:input-mapping` (mytop-project/tracker#618 C3, #208, #960). Package
+  `dev.droidtop.mapping`, plain JVM with no Android types (key codes are written out as ints), so Enginehost and Pythia
+  can bind the same layouts. Its four test classes moved with it.
+
 ## [0.1.2]
 
 ### Added
