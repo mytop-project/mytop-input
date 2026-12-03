@@ -9,6 +9,7 @@ app's own vocabulary on top".
 |---|---|
 | [`:pads`](pads) | `PadFamily` (what a pad's face buttons print: Xbox, PlayStation or Nintendo), `FaceLayout` and `FaceRole` (which button confirms, and the glyph on the button for each job), and `PadFamilies.classify`, from SDL's vendor and product ids (`SdlControllerIds`, generated) and the rules SDL applies around them. Plain JVM |
 | [`:mapping`](mapping) | The controls engine droidtop's `:input-mapping` was: `MappingEngine` (a layout's bindings resolved against a pad's physical inputs), `ControllerLayout` (the layout file format), `PadInputs`, `SteamKeys`, `KeyValues` and `HoldCombo`. Package `dev.droidtop.mapping`; plain JVM, key codes written out as ints |
+| [`:seat`](seat) | `PointerTransform` (a view's touch onto a compositor output) and `PointerTarget` (which output a surface's pointer goes to), from droidtop's `:input-seat`. Package `dev.droidtop.input`; plain JVM |
 
 `:pads` is droidtop's `ControllerClassifier` and Enginehost's `PadFamilies.classify` with their generated
 `SdlControllerIds`, which were the same code twice. Each program keeps its own names (`GlyphFamily`,

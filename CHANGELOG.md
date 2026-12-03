@@ -3,6 +3,13 @@
 All notable changes to mytop-input. Versions follow [Semantic Versioning](https://semver.org/)
 (in 0.x, only a new minor version may break the API; CI enforces it).
 
+## [0.1.4]
+
+### Added
+- `:seat`: `PointerTransform` and `OutputPoint` (a view's touch onto a compositor output, letterboxed or stretched) and
+  `PointerTarget` (which output a surface's pointer motion goes to), moved unchanged from droidtop's `:input-seat`
+  (mytop-project/tracker#908, #960). Package `dev.droidtop.input`; plain JVM. `PointerTransformTest` moved with it.
+
 ## [0.1.3]
 
 ### Added
