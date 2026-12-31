@@ -3,6 +3,12 @@
 All notable changes to mytop-input. Versions follow [Semantic Versioning](https://semver.org/)
 (in 0.x, only a new minor version may break the API; CI enforces it).
 
+## [0.1.5]
+
+### Changed
+- Release qualified unstable, testing and stable source from their matching branches; preserve existing version tags.
+- Qualify and publish the library specification; the public API is unchanged.
+
 ## [0.1.4]
 
 ### Added
